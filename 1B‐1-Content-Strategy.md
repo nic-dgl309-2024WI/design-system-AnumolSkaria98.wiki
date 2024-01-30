@@ -6,3 +6,5 @@
 ## User personas
 ### John Doe
 John Doe is a working professional with a busy schedule and has a small balcony and limited gardening experience. He is Interested in adding greenery to his living space for aesthetic appeal and air purification. John is looking for a website that can provide information about easy-to-care indoor plants that can thrive in low-light conditions.
+### Noah Mathew
+Noah is a student in environmental science at the local university. She is interested in learning more about native plant species and their ecological importance. She is looking for a website which can provide various educational resources, hands-on learning opportunities, and information about various native plants.
