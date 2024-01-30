@@ -9,3 +9,4 @@ John Doe is a working professional with a busy schedule and has a small balcony 
 ### Noah Mathew
 Noah is a student in environmental science at the local university. She is interested in learning more about native plant species and their ecological importance. She is looking for a website which can provide various educational resources, hands-on learning opportunities, and information about various native plants.
 ### Emma Joel
+Emma who is a home gardener who is passionate in gardening and spends much of her free time tending to her backyard garden. Sarah wants to improve her gardening skills and knowledge about different plants, gardening techniques, and landscaping ideas.
