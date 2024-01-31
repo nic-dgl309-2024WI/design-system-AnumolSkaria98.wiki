@@ -20,4 +20,6 @@ Emma needs a way to improve her knowledge in gardening techniques and landscapin
 * "Grow your garden, Grow your savings!"
 * "Welcome to a seamless journey!"
 * "Join our vibrant community!"
+* "Find Your Garden Paradise!"
+* "Grow Your Story!"
 
