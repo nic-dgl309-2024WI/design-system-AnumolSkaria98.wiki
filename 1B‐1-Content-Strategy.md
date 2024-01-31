@@ -51,9 +51,7 @@ Emma needs a way to improve her knowledge in gardening techniques and landscapin
 3. Our nursery
 * Location
 * Facilities
-* Awards and recognitions
-4. Community initiatives
-* Charity works 
+* Awards and recognitions 
 
 ### Product page
 1. Sub pages for different category (eg: Indoor plants, outdoor plants, native plants, flowers, fruits, organic etc..)
