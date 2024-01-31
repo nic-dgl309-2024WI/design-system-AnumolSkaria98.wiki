@@ -40,7 +40,11 @@ Emma needs a way to improve her knowledge in gardening techniques and landscapin
 4. Informational sections (details about the nursery's offerings, gardening tips etc..)
 
 ### Product page
-1. Indoor plants
-* image and description
+1. Sub pages for different category (eg: Indoor plants, outdoor plants, native plants, flowers, fruits, organic etc..)
+* List of plants with image and description. 
+* Add to cart options
+2. Garden supplies (soil, fertilizers and tools)
+* List of supplies with image and description. 
+* Add to cart options
 
 
