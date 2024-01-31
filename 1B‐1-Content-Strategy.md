@@ -25,5 +25,6 @@ Emma needs a way to improve her knowledge in gardening techniques and landscapin
 ## Content outline 
 ### Universal content 
 1. Header
-* 
+* Logo
+* Navigation menu
 
