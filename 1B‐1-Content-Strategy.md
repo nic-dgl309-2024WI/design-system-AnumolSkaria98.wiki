@@ -27,4 +27,9 @@ Emma needs a way to improve her knowledge in gardening techniques and landscapin
 1. Header
 * Logo
 * Navigation menu
+1. Footer
+* Contact information
+* Social media links
+* Privacy policy
+* Terms and conditions
 
