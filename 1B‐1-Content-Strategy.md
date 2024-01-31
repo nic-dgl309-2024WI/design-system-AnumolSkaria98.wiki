@@ -27,7 +27,7 @@ Emma needs a way to improve her knowledge in gardening techniques and landscapin
 1. Header
 * Logo
 * Navigation menu
-1. Footer
+2. Footer
 * Contact information
 * Social media links
 * Privacy policy
@@ -35,7 +35,10 @@ Emma needs a way to improve her knowledge in gardening techniques and landscapin
 
 ### Home page
 1. A section with an image slider, welcome message and prominent CTA's
-2. Featured Products
+2. Featured Products or services
 3. Testimonials
+4. Informational sections (details about the nursery's offerings, gardening tips etc..)
+
+### Product page
 
 
