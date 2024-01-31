@@ -47,4 +47,19 @@ Emma needs a way to improve her knowledge in gardening techniques and landscapin
 * List of supplies with image and description. 
 * Add to cart options
 
+### Services page
+1. Landscape design
+2. Planting services
+3. Garden maintenance
+4. Resources
+* Planting guides
+* care tips
+* FAQ
+5. Consultation
+
+
+
+
+
+
 
