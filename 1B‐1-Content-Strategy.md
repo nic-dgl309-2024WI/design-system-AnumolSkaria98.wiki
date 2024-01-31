@@ -73,6 +73,14 @@ Emma needs a way to improve her knowledge in gardening techniques and landscapin
 * FAQ
 5. Consultation
 
+### Blog page
+1. Featured Posts
+2. Recent Posts
+3. Archive
+4. Subscription to newsletter
+5. Related links 
+
+
 
 
 
