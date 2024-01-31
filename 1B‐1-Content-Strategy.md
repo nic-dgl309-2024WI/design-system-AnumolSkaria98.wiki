@@ -32,4 +32,9 @@ Emma needs a way to improve her knowledge in gardening techniques and landscapin
 * Social media links
 * Privacy policy
 * Terms and conditions
+### Home page
+1. A section with an image slider, welcome message and prominent CTA's
+2. Featured Products
+3. Testimonials
+
 
