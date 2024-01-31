@@ -64,14 +64,15 @@ Emma needs a way to improve her knowledge in gardening techniques and landscapin
 * Add to cart options
 
 ### Services page
-1. Landscape design
-2. Planting services
-3. Garden maintenance
-4. Resources
+1.Gift certificates
+2. Landscape design
+3. Planting services
+4. Garden maintenance
+5. Resources
 * Planting guides
 * care tips
 * FAQ
-5. Consultation
+6. Consultation
 
 ### Blog page
 1. Featured Posts
@@ -79,6 +80,14 @@ Emma needs a way to improve her knowledge in gardening techniques and landscapin
 3. Archive
 4. Subscription to newsletter
 5. Related links 
+
+### Contact Us page
+1. Contact form
+2. Location
+3. Address
+4. Opening hours
+ 
+
 
 
 
