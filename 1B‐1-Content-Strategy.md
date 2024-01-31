@@ -12,6 +12,8 @@ Noah is a research student in environmental science at the local university. She
 Emma who is a home gardener who is passionate in gardening and spends much of her free time tending to her backyard garden. Sarah wants to improve her gardening skills and knowledge about different plants, gardening techniques, and landscaping ideas.
 ## Need statements
 John needs a way to get different kinds of indoor plants that can survive in low- light so that he can enrich his living space with greenery and freshness.
+
 Noah, a research student needs a way to get more knowledge about various native plants and their species so that she can submit her research paper.
+
 Emma needs a way to improve her knowledge in gardening techniques and landscaping ideas so that she can convert her backyard into a thriving haven of natural beauty.
 
