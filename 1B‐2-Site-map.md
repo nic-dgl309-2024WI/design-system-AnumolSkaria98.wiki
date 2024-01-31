@@ -1,3 +1,4 @@
 
-![Site Map](https://github.com/nic-dgl309-2024WI/design-system-AnumolSkaria98/assets/122593362/9f976317-a17d-4fb1-b770-11d5576ec5c2)
+![Site Map](https://github.com/nic-dgl309-2024WI/design-system-AnumolSkaria98/assets/122593362/854444f9-f9b1-4bb4-8d1a-5b783cf3581d)
+
 
