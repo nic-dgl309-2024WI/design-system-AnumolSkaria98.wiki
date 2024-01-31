@@ -17,4 +17,7 @@ Noah, a research student needs a way to get more knowledge about various native 
 
 Emma needs a way to improve her knowledge in gardening techniques and landscaping ideas so that she can convert her backyard into a thriving haven of natural beauty.
 ## Call to actions 
+* "Grow your garden, Grow your savings!"
+* "Welcome to a seamless journey!"
+* "Join our vibrant community!"
 
