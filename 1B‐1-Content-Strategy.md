@@ -54,12 +54,12 @@ Emma needs a way to improve her knowledge in gardening techniques and landscapin
 * Awards and recognitions 
 
 ### Product page
-1. Sub pages for different category (eg: Indoor plants, outdoor plants, native plants, flowers, fruits, organic etc..)
+1. Sub pages for different category (eg: Outdoor plants, native plants, flowers, fruits, organic etc..)
 * List of plants with image and description. 
-* Add to cart options
+* Price details
 2. Garden supplies (soil, fertilizers and tools)
 * List of supplies with image and description. 
-* Add to cart options
+* Price details
 
 ### Services page
 1. Gift certificates
