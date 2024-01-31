@@ -40,5 +40,7 @@ Emma needs a way to improve her knowledge in gardening techniques and landscapin
 4. Informational sections (details about the nursery's offerings, gardening tips etc..)
 
 ### Product page
+1. Indoor plants
+* image and description
 
 
