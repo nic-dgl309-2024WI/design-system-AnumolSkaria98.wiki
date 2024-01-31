@@ -38,20 +38,21 @@ Emma needs a way to improve her knowledge in gardening techniques and landscapin
 2. Featured Products or services
 3. Testimonials
 4. Informational sections (details about the nursery's offerings, gardening tips etc..)
+5. FAQ
+ 
 ### About Us
-1. Welcome to The Outback Nursery
-2. Our Story
+1. Our Story
 * History
 * Mission and Values
-3. Meet our team
+2. Meet our team
 * Founder
 * Nursery Manager
 * Mentors / Consultors
-4. Our nursery
+3. Our nursery
 * Location
 * Facilities
 * Awards and recognitions
-5. Community initiatives
+4. Community initiatives
 * Charity works 
 
 ### Product page
