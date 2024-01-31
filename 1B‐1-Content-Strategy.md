@@ -64,8 +64,7 @@ Emma needs a way to improve her knowledge in gardening techniques and landscapin
 * Add to cart options
 
 ### Services page
-
-1.Gift certificates
+1. Gift certificates
 2. Landscape design
 3. Planting services
 4. Garden maintenance
