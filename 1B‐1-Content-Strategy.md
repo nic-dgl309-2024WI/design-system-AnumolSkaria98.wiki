@@ -5,13 +5,13 @@
 * Community engagement by hosting events, workshops or classes at the nursery.
 ## User personas
 ### John Doe
-John Doe is a working professional with a busy schedule and has a small balcony and limited gardening experience. He is Interested in adding greenery to his living space for aesthetic appeal and air purification. John is looking for a website that can provide information about easy-to-care indoor plants that can thrive in low-light conditions.
+John Doe is a working professional with a busy schedule and has a small balcony and limited gardening experience. He is Interested in adding greenery to his living space for aesthetic appeal and air purification. John is looking for a website that can provide information about easy-to-care plants that can thrive in low-light conditions.
 ### Noah Mathew
 Noah is a research student in environmental science at the local university. She is interested in learning more about native plant species and their ecological importance. She is looking for a website which can provide various educational resources, hands-on learning opportunities, and information about various native plants.
 ### Emma Joel
 Emma who is a home gardener who is passionate in gardening and spends much of her free time tending to her backyard garden. Sarah wants to improve her gardening skills and knowledge about different plants, gardening techniques, and landscaping ideas.
 ## Need statements
-John needs a way to get different kinds of indoor plants that can survive in low- light so that he can enrich his living space with greenery and freshness.
+John needs a way to get different kinds of plants that can survive in low- light so that he can enrich his living space with greenery and freshness.
 
 Noah, a research student needs a way to get more knowledge about various native plants and their species so that she can submit her research paper.
 
