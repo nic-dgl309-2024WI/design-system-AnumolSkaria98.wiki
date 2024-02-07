@@ -29,6 +29,7 @@ Emma needs a way to improve her knowledge in gardening techniques and landscapin
 * Navigation menu
 2. Footer
 * Contact information
+* Operating Hours
 * Social media links
 * Privacy policy
 * Terms and conditions
@@ -39,19 +40,6 @@ Emma needs a way to improve her knowledge in gardening techniques and landscapin
 3. Testimonials
 4. Informational sections (details about the nursery's offerings, gardening tips etc..)
 5. FAQ
- 
-### About Us
-1. Our Story
-* History
-* Mission and Values
-2. Meet our team
-* Founder
-* Nursery Manager
-* Mentors / Consultors
-3. Our nursery
-* Location
-* Facilities
-* Awards and recognitions 
 
 ### Product page
 1. Sub pages for different category (eg: Outdoor plants, native plants, flowers, fruits, organic etc..)
@@ -78,6 +66,18 @@ Emma needs a way to improve her knowledge in gardening techniques and landscapin
 3. Archive
 4. Subscription to newsletter
 5. Related links 
+### About Us
+1. Our Story
+* History
+* Mission and Values
+2. Meet our team
+* Founder
+* Nursery Manager
+* Mentors / Consultors
+3. Our nursery
+* Location
+* Facilities
+* Awards and recognitions 
 
 ### Contact Us page
 1. Contact form
