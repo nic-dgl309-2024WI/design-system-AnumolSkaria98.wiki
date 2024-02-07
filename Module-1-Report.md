@@ -9,3 +9,5 @@ On the developer page, I mistakenly used a passport-sized photo instead of a pro
 1. Developer page photo: rename the image to 'anumol.jpeg'. Tried to capture a professional photograph but was unsuccessful.
 2. User Personas: rewrite user personas. Because, one of them mentioned categories not originally available on the site, such as indoor plants.
 3. Content Outline and site map:  The revisions addressed these issues by reorganizing the content outline and sitemap to improve structure and navigation, as well as by adding CTAs to enhance user engagement and direction.
+## Reflection
+The feedback received from the module was really helpful. It showed the importance of paying close attention to details such as image quality and naming conventions. Furthermore, it underscored the necessity of ensuring proper organization of all elements, including content outlines and sitemaps, along with incorporating clear calls-to-action to enhance the overall effectiveness of the project.
