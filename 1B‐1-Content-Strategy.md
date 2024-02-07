@@ -22,6 +22,8 @@ Emma needs a way to improve her knowledge in gardening techniques and landscapin
 * "Join our vibrant community!"
 * "Find Your Garden Paradise!"
 * "Grow Your Story!"
+* "Explore Our Lush Greenery Today!"
+* "Discover Our Story Today"
 ## Content outline 
 ### Universal content 
 1. Header
