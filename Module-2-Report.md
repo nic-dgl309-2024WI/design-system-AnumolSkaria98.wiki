@@ -16,4 +16,18 @@
 * For coding, almost variables representing the appropriate properties.
 * Some classes have a namespace, and not every CSS ruleset has comments.
 * BEM is almost used consistently.
-* 
+## Revisions
+Based on the feedback received, the following revisions were made to the project:
+* The hover state was adjusted to comply with accessibility standards.
+* Contrast for link colors was improved to meet accessibility standards.
+* Class names were added for each color.
+* Multiple class names were introduced for colors serving as both text and background.
+* Clearer uses, descriptions, and combinations for each color were provided.
+* Accessibility was improved for body text typefaces.
+* A specified set of fonts was established.
+* Utility classes for fonts were added, along with examples to demonstrate usage.
+* Fonts were applied to the design system.
+* Variables representing appropriate properties were added.
+* Namespaces were adjusted for consistency.
+* Comments were added to CSS rulesets where necessary.
+* BEM methodology was applied consistently across the project.
