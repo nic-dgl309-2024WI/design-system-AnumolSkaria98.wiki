@@ -31,3 +31,5 @@ Based on the feedback received, the following revisions were made to the project
 * Namespaces were adjusted for consistency.
 * Comments were added to CSS rulesets where necessary.
 * BEM methodology was applied consistently across the project.
+## Reflection
+The changes made in response to criticism indicate how important it is for design and development projects to pay attention to accessibility, clarity, and consistency. In order to produce a more user-friendly and manageable product, I have discovered how important it is to take into account a variety of factors, including color contrast, typographic accessibility, class name rules, and coding practices.
