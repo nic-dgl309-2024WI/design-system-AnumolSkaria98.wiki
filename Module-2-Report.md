@@ -13,3 +13,7 @@
 * On the typography page, the body text typefaces lack accessibility.
 * There is no specified set of fonts to choose from and it's nearly evident what each font is used for.
 * Utility classes for each font are not provided, no examples are given, and it's difficult to identify the differences between fonts by visuals alone. Moreover, the fonts have not been applied to the design system.
+* For coding, almost variables representing the appropriate properties.
+* Some classes have a namespace, and not every CSS ruleset has comments.
+* BEM is almost used consistently.
+* 
