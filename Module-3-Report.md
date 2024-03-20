@@ -38,4 +38,7 @@ Wireframes:
 * "Garden Maintenance" and "Landscape Design" have been removed from the service page.
 * Testimonials were shown one at a time to increase user interest.
 * Rearranged the footer's social media icons so they are positioned last for better
+## Reflection
+One important thing that has been discovered is how important attention to detail is to having a well-designed and user-friendly website.
+Prioritizing the requirements and expectations of website visitors has become even more crucial with the addition of obvious call-to-actions, breadcrumbs, and strategically positioned social network symbols designed to improve user interaction and navigation.
 
